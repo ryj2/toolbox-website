@@ -56,6 +56,9 @@ export default function Footer() {
               <a href="https://www.netlify.com" className="text-blue-300 text-sm hover:text-white transition-colors">
                 本网站由 Netlify 提供支持
               </a>
+              <a href="https://www.netlify.com">
+                <img src="https://www.netlify.com/assets/badges/netlify-badge-color-accent.svg" alt="Deploys by Netlify" className="h-6" />
+              </a>
             </div>
           </div>
       </div>
